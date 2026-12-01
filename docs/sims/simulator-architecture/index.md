@@ -1,7 +1,7 @@
 ---
 title: Circuit Simulator Architecture
 description: An interactive architecture diagram of the circuit simulator. Click any of its twenty components to see its role, or step through what happens when a student drags a slider.
-image: /sims/simulator-architecture/simulator-architecture.png
+image: sims/simulator-architecture/simulator-architecture.png
 og:image: /sims/simulator-architecture/simulator-architecture.png
 twitter:image: /sims/simulator-architecture/simulator-architecture.png
 social:
